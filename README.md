@@ -1,6 +1,9 @@
 # paperCrawler speed up version
 A crawler for https://ndltd.ncl.edu.tw/ (臺灣碩博士論文加值系統)
 
+For an offline review of an existing export, compare institution names with [school.csv](school.csv) and count duplicate thesis IDs before combining files. Preserve the source date and keep personal information out of shared examples. Check the source site’s access and reuse terms before collecting new material.
+
+
 1. Your should have gotten two numbers from 逸翔
 2. Put them into captchaSolver/config.py `SCHOOLS`
 3. Execute getPaper.py in the project root
